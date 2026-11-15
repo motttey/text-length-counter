@@ -7,8 +7,10 @@ import Main from './components/Main';
 
 export default async function Page() {
   const style = {
+    display: "flex",
+    flexDirection: "column",
     width: "100%",
-    minHeight: "100vh"
+    minHeight: "100dvh"
   };
 
   return (

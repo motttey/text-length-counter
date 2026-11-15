@@ -160,7 +160,7 @@ function Form(props) {
   
     return (
       <main style={{
-        minHeight: "80vh"
+        flex: 1
       }}>
         <section className="section">
           <div className="columns">
